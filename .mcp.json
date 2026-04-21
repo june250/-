@@ -1,8 +1,32 @@
 {
   "mcpServers": {
-    "qcc-mcp-server": {
+    "qcc-company": {
       "type": "http",
-      "url": "https://mcp.qcc.com/basic/stream?key=YOUR_QCC_API_KEY"
+      "url": "https://agent.qcc.com/mcp/company/stream",
+      "headers": {
+        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+      }
+    },
+    "qcc-risk": {
+      "type": "http",
+      "url": "https://agent.qcc.com/mcp/risk/stream",
+      "headers": {
+        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+      }
+    },
+    "qcc-ipr": {
+      "type": "http",
+      "url": "https://agent.qcc.com/mcp/ipr/stream",
+      "headers": {
+        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+      }
+    },
+    "qcc-operation": {
+      "type": "http",
+      "url": "https://agent.qcc.com/mcp/operation/stream",
+      "headers": {
+        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+      }
     }
   }
 }
