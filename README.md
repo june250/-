@@ -17,18 +17,26 @@
 
 ## 在 Claude Code 中启用
 
-1. 在本仓库目录下启动 Claude Code。
-2. 首次加载会弹出是否信任项目 MCP 配置，选择允许。
-3. 执行 `claude mcp list` 查看四个 server 的连接状态，应全部为 connected。
-4. 然后即可在对话中调用企业查询、风险、知产、经营等工具。
+1. 在 shell 中导出你的企查查 API Key 环境变量：
+
+   ```bash
+   export QCC_API_KEY="你的企查查 API Key"
+   ```
+
+   建议写入 `~/.bashrc` / `~/.zshrc` 或使用 direnv 管理，避免每次手动设置。
+
+2. 在本仓库目录下启动 Claude Code。
+3. 首次加载会弹出是否信任项目 MCP 配置，选择允许。
+4. 执行 `claude mcp list` 查看四个 server 的连接状态，应全部为 connected。
+5. 然后即可在对话中调用企业查询、风险、知产、经营等工具。
 
 ## 安全提醒
 
-⚠️ `.mcp.json` 中直接写入了 Bearer Token。如果本仓库会被推送到公开托管平台，请：
+⚠️ `.mcp.json` 通过 `${QCC_API_KEY}` 占位符引用环境变量，**切勿将明文 Token 写入仓库**。如果你曾误将真实 Key 提交过：
 
-- 将 `.mcp.json` 加入 `.gitignore`，仅在本地保留；
-- 或在控制台旋转该 Key，改用企查查允许的占位符 / 环境变量引用方式；
-- 泄露的 Key 应立刻作废并重新申请。
+- 立即登录 [企查查控制台](https://agent.qcc.com/) 作废泄露的 Key 并重新申请；
+- 仅凭 `git revert` / 删除文件不足以清除历史，必须假定明文 Token 已经外泄；
+- 如需彻底从 git 历史移除，可使用 `git filter-repo` 重写历史并强制推送，但仍须先完成上一步的 Key 轮换。
 
 ## 其他
 

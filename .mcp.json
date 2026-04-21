@@ -4,28 +4,28 @@
       "type": "http",
       "url": "https://agent.qcc.com/mcp/company/stream",
       "headers": {
-        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+        "Authorization": "Bearer ${QCC_API_KEY}"
       }
     },
     "qcc-risk": {
       "type": "http",
       "url": "https://agent.qcc.com/mcp/risk/stream",
       "headers": {
-        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+        "Authorization": "Bearer ${QCC_API_KEY}"
       }
     },
     "qcc-ipr": {
       "type": "http",
       "url": "https://agent.qcc.com/mcp/ipr/stream",
       "headers": {
-        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+        "Authorization": "Bearer ${QCC_API_KEY}"
       }
     },
     "qcc-operation": {
       "type": "http",
       "url": "https://agent.qcc.com/mcp/operation/stream",
       "headers": {
-        "Authorization": "Bearer MMzRjI2pBnIypSygfm8ZNqtvCUY8sRSEpQW0ybPXTDtvjDdU"
+        "Authorization": "Bearer ${QCC_API_KEY}"
       }
     }
   }
